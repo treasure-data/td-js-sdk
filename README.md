@@ -329,7 +329,7 @@ If the database does not exist and you have permissions, it will be created for 
 > In other words, if you don't want cookies created for higher level domains, you need to set domain parameter to the specific domain.
 
 **Server Side Cookie:**
-* **config.useServerSideCookie** : Boolean (optional) - enables/disable using ServerSide Cookie. Default: `false`
+* **config.useServerSideCookie** : Boolean (optional) - enables/disables using ServerSide Cookie. Default: `false`
 * **config.sscDomain** : String | () => String (optional) - Domain against which the Server Side Cookie is set. Default: `window.location.hostname`
 * **config.sscServer** : String | (String) => String (optional) - hostname to request server side cookie from. Default: `ssc.${sscDomain}`
 
